@@ -109,6 +109,7 @@ Within each section, projects are sorted by GitHub stars. Counts are refreshed w
 - [kitze/skillbox](https://github.com/kitze/skillbox) - Self-hosted, versioned skills library for AI agents with optional Jev recommendations. ⭐ 290
 - [dbreunig/building-with-jev-skill](https://github.com/dbreunig/building-with-jev-skill) - Agent skill for writing and improving programs that call Jev. ⭐ 170
 - [Dicklesworthstone/skillranker](https://github.com/Dicklesworthstone/skillranker) - Rust CLI that ranks agent skills for the next step from live session context. Ships Claude Code hooks. ⭐ 155
+- [qinpei-dev/permit-mcp](https://github.com/qinpei-dev/permit-mcp) - Uses Jev Choice to route MCP agent tasks and sends low-confidence file actions for human review.
 
 ## Observability
 
